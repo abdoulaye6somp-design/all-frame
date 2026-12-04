@@ -1,9 +1,10 @@
 # Digitalux — vidéos motion design 9:16 (4K)
 
-Deux vidéos verticales 2160×3840 à 30 i/s, construites sur les voix off fournies et la charte graphique Digitalux v1.0 :
+Trois vidéos verticales 2160×3840 à 30 i/s, construites sur les voix off fournies et la charte graphique Digitalux v1.0 :
 
 - **presentation** (43 s) : présentation de Digitalux, de ses solutions, de son expertise et de sa méthode, avec un écran final WhatsApp.
 - **janvier** (42 s) : vidéo conseil « Votre projet web en janvier », avec l'offre de diagnostic offert. L'écran final n'affiche aucun contact, à la demande du client.
+- **priorites** (44 s) : vidéo conseil « 5 priorités digitales pour 2027 » (site web, référencement naturel, expérience client, e-commerce, outils et applications), avec le bouton « Demandez votre devis » et le WhatsApp sur l'écran final.
 
 ## Fichiers livrés (`out/`)
 
@@ -15,23 +16,26 @@ Deux vidéos verticales 2160×3840 à 30 i/s, construites sur les voix off fourn
 | `Digitalux_janvier_9x16_4K.mp4` | Janvier : master 2160×3840, H.264 High 5.2, AAC 320 kb/s, −14 LUFS |
 | `Digitalux_janvier_9x16_1080p.mp4` | Janvier : version 1080×1920 pour le partage |
 | `Digitalux_janvier_apercu_fin.png` | Janvier : image de l'écran final |
-| `mix_presentation.wav`, `mix_janvier.wav` | Mix audio masterisés (voix off + nappe + sons d'interface), 48 kHz |
+| `Digitalux_priorites_2027_9x16_4K.mp4` | Priorités 2027 : master 2160×3840, H.264 High 5.2, AAC 320 kb/s, −14 LUFS |
+| `Digitalux_priorites_2027_9x16_1080p.mp4` | Priorités 2027 : version 1080×1920 pour le partage |
+| `Digitalux_priorites_2027_apercu_fin.png` | Priorités 2027 : image de l'écran final |
+| `mix_presentation.wav`, `mix_janvier.wav`, `mix_priorites.wav` | Mix audio masterisés (voix off + nappe + sons d'interface), 48 kHz |
 
 ## Structure
 
 - `src/template.html` : scène HTML/CSS 1080×1920 commune, couleurs et typographies de la charte.
-- `src/main.js` (presentation) et `src/janvier.js` (janvier) : animations GSAP, timeline pilotée image par image via `window.seek(t)`.
+- `src/main.js` (presentation), `src/janvier.js` (janvier) et `src/priorites.js` (priorites) : animations GSAP, timeline pilotée image par image via `window.seek(t)`.
 - `assets/` : logos officiels du kit (tracés non modifiés), motif de fond Digitalux (`bg/motif_fond.webp`, utilisé sur toutes les scènes bleues), polices Archivo et Inter, icônes Lucide.
 - `scripts/build.js` : assemble `build/<vidéo>.html` autonome (polices, logos, motif, icônes et GSAP intégrés).
 - `scripts/render.js` : rendu Playwright, image par image (`info`, `stills`, `video`) ; la vidéo se choisit avec la variable `VIDEO`.
 - `scripts/audio.py` : habillage sonore entièrement synthétisé (nappe, sons d'interface, ducking sous la voix). La grille d'accords et les repères sonores viennent de la timeline.
 - `scripts/master.sh` : mastering à −14 LUFS avec limiteur.
 - `scripts/finalize.sh` : assemblage vidéo + audio, version 1080p et image d'aperçu.
-- `scripts/vo_presentation.json`, `scripts/vo_janvier.json` : transcriptions mot à mot des voix off, qui servent à caler les animations.
+- `scripts/vo_presentation.json`, `scripts/vo_janvier.json`, `scripts/vo_priorites.json` : transcriptions mot à mot des voix off, qui servent à caler les animations.
 
 ## Refaire le rendu
 
-Prérequis : Node 18+, Chromium avec Playwright, ffmpeg, Python 3 avec numpy et scipy. Les voix off (MP3 ElevenLabs) ne sont pas versionnées : indiquez leur chemin à l'étape audio. Exemple pour la vidéo janvier (remplacez `janvier` par `presentation` pour l'autre) :
+Prérequis : Node 18+, Chromium avec Playwright, ffmpeg, Python 3 avec numpy et scipy. Les voix off (MP3 ElevenLabs) ne sont pas versionnées : indiquez leur chemin à l'étape audio. Exemple pour la vidéo janvier (remplacez `janvier` par `presentation` ou `priorites` pour les autres) :
 
 ```bash
 npm install

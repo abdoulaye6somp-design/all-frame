@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Assemblage final : vidéo 4K + mix audio → MP4 4K, version 1080×1920 et image d'aperçu.
-#   ./scripts/finalize.sh [presentation|janvier]   (par défaut : presentation)
+#   ./scripts/finalize.sh [presentation|janvier|priorites]   (par défaut : presentation)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 V=${1:-presentation}
@@ -9,6 +9,8 @@ case "$V" in
                 TITLE="Digitalux — Le web, pensé pour vos ambitions." ;;
   janvier)      NAME=Digitalux_janvier_9x16; PNG=Digitalux_janvier_apercu_fin.png; AT=40.6
                 TITLE="Digitalux — Votre projet web en janvier" ;;
+  priorites)    NAME=Digitalux_priorites_2027_9x16; PNG=Digitalux_priorites_2027_apercu_fin.png; AT=43.0
+                TITLE="Digitalux — 5 priorités digitales pour 2027" ;;
   *) echo "vidéo inconnue : $V" >&2; exit 1 ;;
 esac
 VID=out/seg/$V/video_4k_noaudio.mp4; A=out/mix_$V.wav

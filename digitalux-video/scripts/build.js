@@ -1,10 +1,10 @@
 // Assemble build/<vidéo>.html : template + animation + GSAP + polices (base64) + logos officiels + icônes Lucide.
-//   node scripts/build.js [presentation|janvier]   (par défaut : presentation)
+//   node scripts/build.js [presentation|janvier|priorites]   (par défaut : presentation)
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js' };
+const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js', priorites: 'src/priorites.js' };
 const video = process.argv[2] || 'presentation';
 if (!VIDEOS[video]) throw new Error('vidéo inconnue : ' + video + ' (' + Object.keys(VIDEOS).join(', ') + ')');
 const rd = (p, enc = 'utf8') => fs.readFileSync(path.join(root, p), enc);
