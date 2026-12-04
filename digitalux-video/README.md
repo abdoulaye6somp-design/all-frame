@@ -14,8 +14,8 @@ Vidéo motion design de 43 s, verticale 2160×3840 à 30 i/s, construite sur la 
 ## Structure
 
 - `src/template.html`, `src/main.js` : scène HTML/CSS 1080×1920 animée avec GSAP (timeline pilotée image par image via `window.seek(t)`).
-- `assets/` : logos officiels du kit (tracés non modifiés), polices Archivo et Inter, icônes Lucide.
-- `scripts/build.js` : assemble `build/index.html` autonome (polices, logos, icônes et GSAP intégrés).
+- `assets/` : logos officiels du kit (tracés non modifiés), motif de fond Digitalux (`bg/motif_fond.webp`, utilisé sur toutes les scènes bleues), polices Archivo et Inter, icônes Lucide.
+- `scripts/build.js` : assemble `build/index.html` autonome (polices, logos, motif, icônes et GSAP intégrés).
 - `scripts/render.js` : rendu Playwright, image par image (`info`, `stills`, `video`).
 - `scripts/audio.py` : habillage sonore entièrement synthétisé (nappe, sons d'interface, ducking sous la voix).
 - `scripts/master.sh` : mastering à −14 LUFS avec limiteur.

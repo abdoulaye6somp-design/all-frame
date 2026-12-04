@@ -16,7 +16,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--night)}
   font-family:'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;color:var(--white)}
 .scene{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;--x:1600;
   clip-path:polygon(calc(var(--x)*1px) 0,1800px 0,1800px 1920px,calc((var(--x) - 408)*1px) 1920px)}
-.dark{background:var(--night)}
+.dark{background:var(--navy)}
+/* Motif de fond Digitalux (image fournie), commun à toutes les scènes sombres */
+.pat{position:absolute;left:-60px;top:-60px;width:1200px;height:2040px;background-size:cover;background-position:center}
 .light{background:var(--cloud)}
 .white{background:var(--white)}
 .a{position:absolute}
@@ -39,9 +41,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--night)}
 .ic svg{width:100%;height:100%;display:block;overflow:visible}
 .halo{position:absolute;border-radius:50%;
   background:radial-gradient(circle at center,rgba(76,255,169,.20) 0%,rgba(76,255,169,.07) 38%,rgba(76,255,169,0) 70%)}
-.fili{position:absolute;opacity:.05}
-.fili svg,.logo svg{width:100%;height:100%;display:block}
-.diag{position:absolute;top:-200px;height:2320px;background:var(--navy);transform:skewX(-12deg)}
+.logo svg{width:100%;height:100%;display:block}
+.diag{position:absolute;top:-200px;height:2320px;background:rgba(15,26,61,.42);transform:skewX(-12deg)}
 .card{position:absolute;border-radius:32px;overflow:hidden}
 .shadow{box-shadow:0 24px 64px rgba(16,39,102,.12),0 4px 16px rgba(16,39,102,.08)}
 svg.draw{position:absolute;overflow:visible}

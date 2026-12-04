@@ -53,7 +53,14 @@
     path.style.strokeDashoffset = L;
     return L;
   }
-  const scene = (cls, css = '') => D(stage, 'scene ' + cls, css);
+  // Scènes sombres : motif de fond Digitalux. Toutes les couches de motif suivent la même dérive lente,
+  // le motif reste donc continu d'une scène sombre à l'autre pendant les transitions.
+  const PATS = [];
+  const scene = (cls, css = '') => {
+    const s = D(stage, 'scene ' + cls, css);
+    if (cls === 'dark') PATS.push(D(s, 'pat'));
+    return s;
+  };
 
   // Logo officiel (négatif) : symbole et mot-symbole animés séparément, tracés intacts.
   let clipN = 0;
@@ -78,14 +85,6 @@
     tl.to(L.rect, { attr: { width: L.ww }, duration: 0.85, ease: 'power3.inOut' }, t + 0.22);
     tl.to(L.word, { x: 0, duration: 1.05, ease: 'expo.out' }, t + 0.22);
     sfx('logo', t, 1);
-  }
-  // Continent en filigrane (forme graphique autorisée par la charte, 5 %)
-  function fili(p, x, y, h, op = 0.05) {
-    const L = LOGOS.sym;
-    const [, , vw, vh] = L.vb.split(/\s+/).map(Number);
-    const e = D(p, 'fili', `left:${x}px;top:${y}px;width:${(h * vw) / vh}px;height:${h}px;opacity:${op}`);
-    e.innerHTML = `<svg viewBox="${L.vb}">${L.paths[0].replace(/fill="[^"]*"/, 'fill="#FFFFFF"')}</svg>`;
-    return e;
   }
   // Titres en mots masqués
   function title(p, x, y, size, lines, o = {}) {
@@ -131,8 +130,6 @@
   const s1 = scene('dark', '--x:-100');
   const h1 = D(s1, 'halo', 'left:360px;top:-300px;width:1150px;height:1150px');
   tl.fromTo(h1, { x: 0, y: 0 }, { x: -140, y: 160, duration: T(6.2), ease: 'none' }, 0);
-  const f1 = fili(s1, 470, 900, 1250, 0.045);
-  tl.fromTo(f1, { y: 40 }, { y: -40, duration: T(6.2), ease: 'none' }, 0);
 
   const tA = title(s1, 80, 205, 112, [['Le', 'digital'], ['façonne'], [['l’avenir.', 'g']]]);
   wordsIn(tA, [0.12, 0.24, T(1.12), T(1.75)], 0.8);
@@ -243,8 +240,6 @@
   const s2 = scene('dark');
   const d2 = D(s2, 'diag', 'left:660px;width:1000px');
   tl.fromTo(d2, { x: 800 }, { x: 0, duration: 1.2, ease: 'expo.out' }, T(6.05));
-  const f2 = fili(s2, 360, 620, 1450, 0.05);
-  tl.fromTo(f2, { x: 60 }, { x: -30, duration: 3.6, ease: 'none' }, T(5.95));
   const h2 = D(s2, 'halo', 'left:-20px;top:270px;width:1120px;height:1120px');
   tl.fromTo(h2, { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 1.8, ease: 'power2.out' }, T(6.25));
   const L2 = logoNeg(s2, 110, 612, 860);
@@ -489,8 +484,6 @@
   const s4 = scene('dark');
   const h4 = D(s4, 'halo', 'left:-420px;top:-380px;width:1150px;height:1150px');
   tl.fromTo(h4, { x: 0, y: 0 }, { x: 160, y: 120, duration: 9, ease: 'none' }, T(17.9));
-  const f4 = fili(s4, 520, 1240, 900, 0.04);
-  tl.fromTo(f4, { y: 30 }, { y: -40, duration: 9, ease: 'none' }, T(17.9));
   const sur4 = D(s4, 'a sur g', 'left:80px;top:186px', 'Notre expertise');
   gsap.set(sur4, { opacity: 0, y: 16 });
   tl.to(sur4, { opacity: 1, y: 0, duration: 0.6, ease: 'expo.out' }, T(19.65));
@@ -785,8 +778,6 @@
   const s6 = scene('dark');
   const d6 = D(s6, 'diag', 'left:700px;width:1000px');
   tl.fromTo(d6, { x: 800 }, { x: 0, duration: 1.3, ease: 'expo.out' }, T(36.55));
-  const f6 = fili(s6, 420, 1020, 1250, 0.05);
-  tl.fromTo(f6, { y: 50 }, { y: -40, duration: 6.5, ease: 'none' }, T(36.45));
   const h6 = D(s6, 'halo', 'left:-20px;top:200px;width:1120px;height:1120px');
   tl.fromTo(h6, { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 2.0, ease: 'power2.out' }, T(36.8));
   tl.to(h6, { x: 40, y: 60, duration: 4, ease: 'sine.inOut' }, T(38.8));
@@ -816,6 +807,8 @@
   wm.innerHTML = `<svg viewBox="${LOGOS.sym.vb}" style="width:100%;height:100%;display:block">${LOGOS.sym.paths[0]}</svg>`;
   tl.to(wm, { opacity: 1, duration: 0.4 }, T(9.45));
   tl.to(wm, { opacity: 0, duration: 0.3 }, T(36.4));
+
+  tl.fromTo(PATS, { x: 0, y: 0, scale: 1 }, { x: -30, y: -50, scale: 1.04, duration: DUR, ease: 'none' }, 0);
 
   tl.set({}, {}, DUR);   // fixe la durée totale
 

@@ -32,8 +32,11 @@ const fontsCss = `
   src:url(${font('inter-latin-wght-normal.woff2')}) format('woff2');}
 `;
 
+// Motif de fond fourni par Digitalux (scènes sombres)
+const patternCss = `.pat{background-image:url(data:image/webp;base64,${rd('assets/bg/motif_fond.webp', null).toString('base64')})}`;
+
 let html = rd('src/template.html');
-html = html.replace('/*__FONTS__*/', fontsCss);
+html = html.replace('/*__FONTS__*/', () => fontsCss + patternCss);
 html = html.replace('/*__GSAP__*/', () => rd('src/gsap.min.js'));
 html = html.replace('/*__DATA__*/', () => `window.ICONS=${JSON.stringify(icons)};window.LOGOS=${JSON.stringify(logos)};`);
 html = html.replace('/*__MAIN__*/', () => rd('src/main.js'));
