@@ -1,4 +1,4 @@
-// Rendu image par image de build/index.html.
+// Rendu image par image de build/<vidéo>.html (variable d'environnement VIDEO, par défaut presentation).
 //   node scripts/render.js stills <dossier> <scale> t1 t2 ...    → PNG aux instants donnés (contrôle)
 //   node scripts/render.js video <fichier.mp4> <scale> <i0> <i1> → images i0..i1-1, encodées en H.264
 //   node scripts/render.js info                                   → durée + repères sonores (JSON)
@@ -8,7 +8,8 @@ const path = require('path');
 const fs = require('fs');
 
 const FPS = 30;
-const page_url = 'file://' + path.resolve(__dirname, '../build/index.html');
+const VIDEO = process.env.VIDEO || 'presentation';
+const page_url = 'file://' + path.resolve(__dirname, `../build/${VIDEO}.html`);
 
 async function open(scale) {
   const browser = await chromium.launch({ args: ['--disable-gpu-vsync', '--font-render-hinting=none'] });
@@ -24,7 +25,7 @@ async function open(scale) {
   const [mode, a1, a2, ...rest] = process.argv.slice(2);
   if (mode === 'info') {
     const { browser, page } = await open(1);
-    const info = await page.evaluate(() => ({ dur: window.DUR, fps: 30, sfx: window.SFX }));
+    const info = await page.evaluate(() => ({ dur: window.DUR, fps: 30, sfx: window.SFX, music: window.MUSIC || null }));
     console.log(JSON.stringify(info));
     await browser.close();
     return;

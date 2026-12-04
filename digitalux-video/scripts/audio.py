@@ -75,7 +75,7 @@ def decay(n, tau, att=0.002):
 
 
 # ── Nappe musicale ──────────────────────────────────────────────────────
-CHORDS = [  # (début en s, notes MIDI) — ré majeur, calme et lumineux
+DEFAULT_CHORDS = [  # (début en s, notes MIDI) — ré majeur, calme et lumineux
     (0.0, [47, 54, 57, 61, 62]),     # Si m9
     (3.8, [43, 50, 54, 57, 59]),     # Sol maj9
     (6.9, [50, 54, 57, 61, 64]),     # Ré maj9 (apparition du logo)
@@ -95,6 +95,8 @@ CHORDS = [  # (début en s, notes MIDI) — ré majeur, calme et lumineux
     (37.0, [43, 54, 59, 62, 69]),    # Sol maj7
     (38.7, [38, 50, 57, 61, 64, 66]),  # Ré maj9 final
 ]
+# La timeline peut fournir sa propre grille d'accords (window.MUSIC), calée sur ses scènes.
+CHORDS = [(float(t), list(n)) for t, n in info["music"]] if info.get("music") else DEFAULT_CHORDS
 
 
 def pad_note(f, dur, att=0.9, rel=1.5):

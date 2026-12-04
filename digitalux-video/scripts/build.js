@@ -1,8 +1,12 @@
-// Assemble build/index.html : template + main.js + GSAP + polices (base64) + logos officiels + icônes Lucide.
+// Assemble build/<vidéo>.html : template + animation + GSAP + polices (base64) + logos officiels + icônes Lucide.
+//   node scripts/build.js [presentation|janvier]   (par défaut : presentation)
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
+const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js' };
+const video = process.argv[2] || 'presentation';
+if (!VIDEOS[video]) throw new Error('vidéo inconnue : ' + video + ' (' + Object.keys(VIDEOS).join(', ') + ')');
 const rd = (p, enc = 'utf8') => fs.readFileSync(path.join(root, p), enc);
 
 // Icônes Lucide : on garde uniquement le contenu interne du <svg>
@@ -39,8 +43,8 @@ let html = rd('src/template.html');
 html = html.replace('/*__FONTS__*/', () => fontsCss + patternCss);
 html = html.replace('/*__GSAP__*/', () => rd('src/gsap.min.js'));
 html = html.replace('/*__DATA__*/', () => `window.ICONS=${JSON.stringify(icons)};window.LOGOS=${JSON.stringify(logos)};`);
-html = html.replace('/*__MAIN__*/', () => rd('src/main.js'));
+html = html.replace('/*__MAIN__*/', () => rd(VIDEOS[video]));
 
 fs.mkdirSync(path.join(root, 'build'), { recursive: true });
-fs.writeFileSync(path.join(root, 'build/index.html'), html);
-console.log('build/index.html', (html.length / 1024).toFixed(0) + ' Ko', Object.keys(icons).length, 'icônes', logos.neg.paths.length, 'chemins logo');
+fs.writeFileSync(path.join(root, `build/${video}.html`), html);
+console.log(`build/${video}.html`, (html.length / 1024).toFixed(0) + ' Ko', Object.keys(icons).length, 'icônes', logos.neg.paths.length, 'chemins logo');

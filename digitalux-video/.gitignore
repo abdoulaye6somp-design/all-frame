@@ -1,5 +1,5 @@
 node_modules/
 build/
 out/seg/
-out/mix_raw.wav
-out/info.json
+out/mix_raw*.wav
+out/info*.json

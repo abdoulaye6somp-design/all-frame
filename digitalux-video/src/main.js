@@ -1,6 +1,6 @@
 /* Digitalux — vidéo de présentation 9:16 (1080×1920 CSS px, rendu ×2 = 2160×3840).
    Toute l'animation tient dans une timeline GSAP en pause : window.seek(t) affiche l'image exacte à t secondes.
-   Les temps "VO" proviennent de la transcription mot à mot de la voix off (scripts/vo_timings.json). */
+   Les temps "VO" proviennent de la transcription mot à mot de la voix off (scripts/vo_presentation.json). */
 (async () => {
   await Promise.all([
     document.fonts.load('800 100px Archivo'), document.fonts.load('700 100px Archivo'),
