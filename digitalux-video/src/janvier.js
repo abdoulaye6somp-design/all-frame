@@ -458,9 +458,12 @@
   const c4 = month(calW, 80, 470, 120, 112, 110, false);
   gsap.set(c4.card, { opacity: 0, y: 90 });
   tl.to(c4.card, { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out' }, T(22.3));
+  // Les extrémités (4 et 29) s'arrêtent sous les pastilles rondes pour ne laisser dépasser aucun liseré
   const bars4 = [[4, 10], [11, 17], [18, 24], [25, 29]].map(([a, b]) => {
     const A = c4.days[a], B = c4.days[b];
-    return R(c4.under, A.lx + 8, A.ly + (c4.rowH - 76) / 2, B.lx - A.lx + c4.cell - 16, 76, MINT, 38, `box-shadow:inset 0 0 0 2px ${GREEN};transform-origin:0 50%`);
+    const x0 = a === 4 ? A.lx + c4.cell / 2 - 20 : A.lx + 8;
+    const x1 = b === 29 ? B.lx + c4.cell / 2 + 20 : B.lx + c4.cell - 8;
+    return R(c4.under, x0, A.ly + (c4.rowH - 76) / 2, x1 - x0, 76, MINT, 38, `box-shadow:inset 0 0 0 2px ${GREEN};transform-origin:0 50%`);
   });
   gsap.set(bars4, { scaleX: 0 });
   const e4 = c4.days[4], e29 = c4.days[29], e31 = c4.days[31];
