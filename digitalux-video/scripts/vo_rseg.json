@@ -1,0 +1,656 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.58,
+  "text": " Et si l'avenir de l'entrepreneuriat guinéen se construisait ensemble ?",
+  "words": [
+   {
+    "w": " Et",
+    "s": 0.0,
+    "e": 0.14
+   },
+   {
+    "w": " si",
+    "s": 0.14,
+    "e": 0.36
+   },
+   {
+    "w": " l",
+    "s": 0.36,
+    "e": 0.46
+   },
+   {
+    "w": "'avenir",
+    "s": 0.46,
+    "e": 0.76
+   },
+   {
+    "w": " de",
+    "s": 0.76,
+    "e": 0.88
+   },
+   {
+    "w": " l",
+    "s": 0.88,
+    "e": 0.96
+   },
+   {
+    "w": "'entrepreneuriat",
+    "s": 0.96,
+    "e": 1.54
+   },
+   {
+    "w": " guinéen",
+    "s": 1.54,
+    "e": 2.0
+   },
+   {
+    "w": " se",
+    "s": 2.0,
+    "e": 2.16
+   },
+   {
+    "w": " construisait",
+    "s": 2.16,
+    "e": 2.66
+   },
+   {
+    "w": " ensemble",
+    "s": 2.66,
+    "e": 2.98
+   },
+   {
+    "w": " ?",
+    "s": 2.98,
+    "e": 3.58
+   }
+  ]
+ },
+ {
+  "start": 3.58,
+  "end": 7.52,
+  "text": " Découvrez le RSG, le réseau soutien aux entrepreneurs guinéens.",
+  "words": [
+   {
+    "w": " Découvrez",
+    "s": 3.58,
+    "e": 4.1
+   },
+   {
+    "w": " le",
+    "s": 4.1,
+    "e": 4.24
+   },
+   {
+    "w": " RSG,",
+    "s": 4.24,
+    "e": 4.98
+   },
+   {
+    "w": " le",
+    "s": 5.28,
+    "e": 5.46
+   },
+   {
+    "w": " réseau",
+    "s": 5.46,
+    "e": 5.8
+   },
+   {
+    "w": " soutien",
+    "s": 5.8,
+    "e": 6.22
+   },
+   {
+    "w": " aux",
+    "s": 6.22,
+    "e": 6.46
+   },
+   {
+    "w": " entrepreneurs",
+    "s": 6.46,
+    "e": 6.86
+   },
+   {
+    "w": " guinéens.",
+    "s": 6.86,
+    "e": 7.52
+   }
+  ]
+ },
+ {
+  "start": 7.82,
+  "end": 11.16,
+  "text": " Une communauté qui connecte les entrepreneurs de guiné et de la diaspora",
+  "words": [
+   {
+    "w": " Une",
+    "s": 7.82,
+    "e": 8.0
+   },
+   {
+    "w": " communauté",
+    "s": 8.0,
+    "e": 8.46
+   },
+   {
+    "w": " qui",
+    "s": 8.46,
+    "e": 8.64
+   },
+   {
+    "w": " connecte",
+    "s": 8.64,
+    "e": 9.1
+   },
+   {
+    "w": " les",
+    "s": 9.1,
+    "e": 9.24
+   },
+   {
+    "w": " entrepreneurs",
+    "s": 9.24,
+    "e": 9.66
+   },
+   {
+    "w": " de",
+    "s": 9.66,
+    "e": 9.94
+   },
+   {
+    "w": " guiné",
+    "s": 9.94,
+    "e": 10.28
+   },
+   {
+    "w": " et",
+    "s": 10.28,
+    "e": 10.52
+   },
+   {
+    "w": " de",
+    "s": 10.52,
+    "e": 10.62
+   },
+   {
+    "w": " la",
+    "s": 10.62,
+    "e": 10.72
+   },
+   {
+    "w": " diaspora",
+    "s": 10.72,
+    "e": 11.16
+   }
+  ]
+ },
+ {
+  "start": 11.16,
+  "end": 16.08,
+  "text": " pour créer des passerelles, partager des expériences et faire émerger de nouvelles opportunités.",
+  "words": [
+   {
+    "w": " pour",
+    "s": 11.16,
+    "e": 11.58
+   },
+   {
+    "w": " créer",
+    "s": 11.58,
+    "e": 11.84
+   },
+   {
+    "w": " des",
+    "s": 11.84,
+    "e": 11.98
+   },
+   {
+    "w": " passerelles,",
+    "s": 11.98,
+    "e": 12.5
+   },
+   {
+    "w": " partager",
+    "s": 12.72,
+    "e": 13.04
+   },
+   {
+    "w": " des",
+    "s": 13.04,
+    "e": 13.26
+   },
+   {
+    "w": " expériences",
+    "s": 13.26,
+    "e": 13.98
+   },
+   {
+    "w": " et",
+    "s": 13.98,
+    "e": 14.24
+   },
+   {
+    "w": " faire",
+    "s": 14.24,
+    "e": 14.4
+   },
+   {
+    "w": " émerger",
+    "s": 14.4,
+    "e": 14.9
+   },
+   {
+    "w": " de",
+    "s": 14.9,
+    "e": 15.1
+   },
+   {
+    "w": " nouvelles",
+    "s": 15.1,
+    "e": 15.34
+   },
+   {
+    "w": " opportunités.",
+    "s": 15.34,
+    "e": 16.08
+   }
+  ]
+ },
+ {
+  "start": 16.5,
+  "end": 19.54,
+  "text": " À travers ses programmes de mentorat, son networking stratégique,",
+  "words": [
+   {
+    "w": " À",
+    "s": 16.5,
+    "e": 16.62
+   },
+   {
+    "w": " travers",
+    "s": 16.62,
+    "e": 16.84
+   },
+   {
+    "w": " ses",
+    "s": 16.84,
+    "e": 17.02
+   },
+   {
+    "w": " programmes",
+    "s": 17.02,
+    "e": 17.32
+   },
+   {
+    "w": " de",
+    "s": 17.32,
+    "e": 17.52
+   },
+   {
+    "w": " mentorat,",
+    "s": 17.52,
+    "e": 18.0
+   },
+   {
+    "w": " son",
+    "s": 18.28,
+    "e": 18.38
+   },
+   {
+    "w": " networking",
+    "s": 18.38,
+    "e": 18.76
+   },
+   {
+    "w": " stratégique,",
+    "s": 18.76,
+    "e": 19.54
+   }
+  ]
+ },
+ {
+  "start": 19.82,
+  "end": 22.48,
+  "text": " le partage d'opportunités et le développement d'initiatives,",
+  "words": [
+   {
+    "w": " le",
+    "s": 19.82,
+    "e": 19.9
+   },
+   {
+    "w": " partage",
+    "s": 19.9,
+    "e": 20.28
+   },
+   {
+    "w": " d",
+    "s": 20.28,
+    "e": 20.38
+   },
+   {
+    "w": "'opportunités",
+    "s": 20.38,
+    "e": 20.94
+   },
+   {
+    "w": " et",
+    "s": 20.94,
+    "e": 21.22
+   },
+   {
+    "w": " le",
+    "s": 21.22,
+    "e": 21.34
+   },
+   {
+    "w": " développement",
+    "s": 21.34,
+    "e": 21.72
+   },
+   {
+    "w": " d",
+    "s": 21.72,
+    "e": 21.94
+   },
+   {
+    "w": "'initiatives,",
+    "s": 21.94,
+    "e": 22.48
+   }
+  ]
+ },
+ {
+  "start": 22.96,
+  "end": 26.96,
+  "text": " le RSG construit un réseau engagé, solidaire et tourné vers l'action.",
+  "words": [
+   {
+    "w": " le",
+    "s": 22.96,
+    "e": 23.08
+   },
+   {
+    "w": " RSG",
+    "s": 23.08,
+    "e": 23.72
+   },
+   {
+    "w": " construit",
+    "s": 23.72,
+    "e": 24.16
+   },
+   {
+    "w": " un",
+    "s": 24.16,
+    "e": 24.26
+   },
+   {
+    "w": " réseau",
+    "s": 24.26,
+    "e": 24.56
+   },
+   {
+    "w": " engagé,",
+    "s": 24.56,
+    "e": 25.18
+   },
+   {
+    "w": " solidaire",
+    "s": 25.36,
+    "e": 25.98
+   },
+   {
+    "w": " et",
+    "s": 25.98,
+    "e": 26.14
+   },
+   {
+    "w": " tourné",
+    "s": 26.14,
+    "e": 26.52
+   },
+   {
+    "w": " vers",
+    "s": 26.52,
+    "e": 26.66
+   },
+   {
+    "w": " l",
+    "s": 26.66,
+    "e": 26.78
+   },
+   {
+    "w": "'action.",
+    "s": 26.78,
+    "e": 26.96
+   }
+  ]
+ },
+ {
+  "start": 26.96,
+  "end": 31.68,
+  "text": " Découvrez un espace digital pensé pour rapprocher les talents, valoriser les initiatives",
+  "words": [
+   {
+    "w": " Découvrez",
+    "s": 26.96,
+    "e": 27.8
+   },
+   {
+    "w": " un",
+    "s": 27.8,
+    "e": 27.9
+   },
+   {
+    "w": " espace",
+    "s": 27.9,
+    "e": 28.22
+   },
+   {
+    "w": " digital",
+    "s": 28.22,
+    "e": 28.64
+   },
+   {
+    "w": " pensé",
+    "s": 28.64,
+    "e": 29.14
+   },
+   {
+    "w": " pour",
+    "s": 29.14,
+    "e": 29.28
+   },
+   {
+    "w": " rapprocher",
+    "s": 29.28,
+    "e": 29.82
+   },
+   {
+    "w": " les",
+    "s": 29.82,
+    "e": 29.94
+   },
+   {
+    "w": " talents,",
+    "s": 29.94,
+    "e": 30.22
+   },
+   {
+    "w": " valoriser",
+    "s": 30.54,
+    "e": 31.0
+   },
+   {
+    "w": " les",
+    "s": 31.0,
+    "e": 31.12
+   },
+   {
+    "w": " initiatives",
+    "s": 31.12,
+    "e": 31.68
+   }
+  ]
+ },
+ {
+  "start": 31.68,
+  "end": 33.92,
+  "text": " et faire grandir l'entrepreneuriat guinéen.",
+  "words": [
+   {
+    "w": " et",
+    "s": 31.68,
+    "e": 32.06
+   },
+   {
+    "w": " faire",
+    "s": 32.06,
+    "e": 32.26
+   },
+   {
+    "w": " grandir",
+    "s": 32.26,
+    "e": 32.8
+   },
+   {
+    "w": " l",
+    "s": 32.8,
+    "e": 32.9
+   },
+   {
+    "w": "'entrepreneuriat",
+    "s": 32.9,
+    "e": 33.5
+   },
+   {
+    "w": " guinéen.",
+    "s": 33.5,
+    "e": 33.92
+   }
+  ]
+ },
+ {
+  "start": 34.18,
+  "end": 36.78,
+  "text": " Votre vision mérite une présence digitale à sa hauteur.",
+  "words": [
+   {
+    "w": " Votre",
+    "s": 34.18,
+    "e": 34.52
+   },
+   {
+    "w": " vision",
+    "s": 34.52,
+    "e": 34.78
+   },
+   {
+    "w": " mérite",
+    "s": 34.78,
+    "e": 35.32
+   },
+   {
+    "w": " une",
+    "s": 35.32,
+    "e": 35.42
+   },
+   {
+    "w": " présence",
+    "s": 35.42,
+    "e": 35.76
+   },
+   {
+    "w": " digitale",
+    "s": 35.76,
+    "e": 36.26
+   },
+   {
+    "w": " à",
+    "s": 36.26,
+    "e": 36.34
+   },
+   {
+    "w": " sa",
+    "s": 36.34,
+    "e": 36.44
+   },
+   {
+    "w": " hauteur.",
+    "s": 36.44,
+    "e": 36.78
+   }
+  ]
+ },
+ {
+  "start": 37.16,
+  "end": 38.92,
+  "text": " Confiez votre projet à DigitalX.",
+  "words": [
+   {
+    "w": " Confiez",
+    "s": 37.16,
+    "e": 37.5
+   },
+   {
+    "w": " votre",
+    "s": 37.5,
+    "e": 37.64
+   },
+   {
+    "w": " projet",
+    "s": 37.64,
+    "e": 38.08
+   },
+   {
+    "w": " à",
+    "s": 38.08,
+    "e": 38.28
+   },
+   {
+    "w": " DigitalX.",
+    "s": 38.28,
+    "e": 38.92
+   }
+  ]
+ },
+ {
+  "start": 39.28,
+  "end": 41.04,
+  "text": " Demandez votre devis dès maintenant !",
+  "words": [
+   {
+    "w": " Demandez",
+    "s": 39.28,
+    "e": 39.66
+   },
+   {
+    "w": " votre",
+    "s": 39.66,
+    "e": 39.84
+   },
+   {
+    "w": " devis",
+    "s": 39.84,
+    "e": 40.22
+   },
+   {
+    "w": " dès",
+    "s": 40.22,
+    "e": 40.46
+   },
+   {
+    "w": " maintenant",
+    "s": 40.46,
+    "e": 40.78
+   },
+   {
+    "w": " !",
+    "s": 40.78,
+    "e": 41.04
+   }
+  ]
+ }
+]

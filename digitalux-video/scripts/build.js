@@ -1,10 +1,12 @@
 // Assemble build/<vidéo>.html : template + animation + GSAP + polices (base64) + logos officiels + icônes Lucide.
-//   node scripts/build.js [presentation|janvier|priorites]   (par défaut : presentation)
+//   node scripts/build.js [presentation|janvier|priorites|rseg]   (par défaut : presentation)
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js', priorites: 'src/priorites.js' };
+const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js', priorites: 'src/priorites.js', rseg: 'src/rseg.js' };
+// Images propres à une vidéo (captures d'écran), intégrées en base64 dans window.IMGS
+const IMAGES = { rseg: 'assets/rseg' };
 const video = process.argv[2] || 'presentation';
 if (!VIDEOS[video]) throw new Error('vidéo inconnue : ' + video + ' (' + Object.keys(VIDEOS).join(', ') + ')');
 const rd = (p, enc = 'utf8') => fs.readFileSync(path.join(root, p), enc);
@@ -42,9 +44,17 @@ const patternCss = `.pat{background-image:url(data:image/webp;base64,${rd('asset
 let html = rd('src/template.html');
 html = html.replace('/*__FONTS__*/', () => fontsCss + patternCss);
 html = html.replace('/*__GSAP__*/', () => rd('src/gsap.min.js'));
-html = html.replace('/*__DATA__*/', () => `window.ICONS=${JSON.stringify(icons)};window.LOGOS=${JSON.stringify(logos)};`);
+const imgs = {};
+if (IMAGES[video]) {
+  const mime = { webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png' };
+  for (const f of fs.readdirSync(path.join(root, IMAGES[video]))) {
+    const ext = f.split('.').pop();
+    if (mime[ext]) imgs[f.replace(/\.[^.]+$/, '')] = `data:${mime[ext]};base64,` + rd(IMAGES[video] + '/' + f, null).toString('base64');
+  }
+}
+html = html.replace('/*__DATA__*/', () => `window.ICONS=${JSON.stringify(icons)};window.LOGOS=${JSON.stringify(logos)};window.IMGS=${JSON.stringify(imgs)};`);
 html = html.replace('/*__MAIN__*/', () => rd(VIDEOS[video]));
 
 fs.mkdirSync(path.join(root, 'build'), { recursive: true });
 fs.writeFileSync(path.join(root, `build/${video}.html`), html);
-console.log(`build/${video}.html`, (html.length / 1024).toFixed(0) + ' Ko', Object.keys(icons).length, 'icônes', logos.neg.paths.length, 'chemins logo');
+console.log(`build/${video}.html`, (html.length / 1024).toFixed(0) + ' Ko', Object.keys(icons).length, 'icônes', logos.neg.paths.length, 'chemins logo', Object.keys(imgs).length, 'images');
