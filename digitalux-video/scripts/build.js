@@ -27,6 +27,7 @@ function logo(file) {
 }
 const logos = {
   neg: logo('Digitalux_logo_principal_negatif.svg'),
+  pos: logo('Digitalux_logo_principal_couleur.svg'),
   sym: logo('Digitalux_symbole_couleur.svg'),
 };
 
