@@ -471,7 +471,7 @@
   gsap.set(lens, { opacity: 0, scale: 0.6, transformOrigin: `${1144 * k4 + 60 - LX}px 0px` });
   tl.to(lens, { opacity: 1, scale: 1, duration: 0.55, ease: 'back.out(1.7)' }, T(33.72));
   sfx('pop', T(33.72), 0.7);
-  const rgFR = G(lin, 93, 34, 108, 90, `border-radius:45px;box-shadow:0 0 0 4px ${GREEN},0 0 0 10px rgba(76,255,169,.25)`);
+  const rgFR = G(lin, 84, 45, 124, 92, `border-radius:46px;box-shadow:0 0 0 4px ${GREEN},0 0 0 10px rgba(76,255,169,.25)`);
   gsap.set(rgFR, { opacity: 0, scale: 1.15 });
   tl.to(rgFR, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2)' }, T(34.36));
   tl.to(rgFR, { opacity: 0, duration: 0.25 }, T(34.85));
