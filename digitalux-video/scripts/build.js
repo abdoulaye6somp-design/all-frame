@@ -1,12 +1,12 @@
 // Assemble build/<vidéo>.html : template + animation + GSAP + polices (base64) + logos officiels + icônes Lucide.
-//   node scripts/build.js [presentation|janvier|priorites|rseg]   (par défaut : presentation)
+//   node scripts/build.js [presentation|janvier|priorites|rseg|nimba]   (par défaut : presentation)
 const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js', priorites: 'src/priorites.js', rseg: 'src/rseg.js' };
+const VIDEOS = { presentation: 'src/main.js', janvier: 'src/janvier.js', priorites: 'src/priorites.js', rseg: 'src/rseg.js', nimba: 'src/nimba.js' };
 // Images propres à une vidéo (captures d'écran), intégrées en base64 dans window.IMGS
-const IMAGES = { rseg: 'assets/rseg' };
+const IMAGES = { rseg: 'assets/rseg', nimba: 'assets/nimba' };
 const video = process.argv[2] || 'presentation';
 if (!VIDEOS[video]) throw new Error('vidéo inconnue : ' + video + ' (' + Object.keys(VIDEOS).join(', ') + ')');
 const rd = (p, enc = 'utf8') => fs.readFileSync(path.join(root, p), enc);
