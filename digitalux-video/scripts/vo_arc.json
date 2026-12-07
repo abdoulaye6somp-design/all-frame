@@ -1,0 +1,1060 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.44,
+  "text": " Et si le digital devenait un véritable levier pour donner plus de visibilité aux organisations",
+  "words": [
+   {
+    "w": " Et",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": " si",
+    "s": 0.16,
+    "e": 0.34
+   },
+   {
+    "w": " le",
+    "s": 0.34,
+    "e": 0.46
+   },
+   {
+    "w": " digital",
+    "s": 0.46,
+    "e": 0.86
+   },
+   {
+    "w": " devenait",
+    "s": 0.86,
+    "e": 1.32
+   },
+   {
+    "w": " un",
+    "s": 1.32,
+    "e": 1.42
+   },
+   {
+    "w": " véritable",
+    "s": 1.42,
+    "e": 1.9
+   },
+   {
+    "w": " levier",
+    "s": 1.9,
+    "e": 2.5
+   },
+   {
+    "w": " pour",
+    "s": 2.5,
+    "e": 2.7
+   },
+   {
+    "w": " donner",
+    "s": 2.7,
+    "e": 2.9
+   },
+   {
+    "w": " plus",
+    "s": 2.9,
+    "e": 3.24
+   },
+   {
+    "w": " de",
+    "s": 3.24,
+    "e": 3.4
+   },
+   {
+    "w": " visibilité",
+    "s": 3.4,
+    "e": 3.98
+   },
+   {
+    "w": " aux",
+    "s": 3.98,
+    "e": 4.12
+   },
+   {
+    "w": " organisations",
+    "s": 4.12,
+    "e": 4.44
+   }
+  ]
+ },
+ {
+  "start": 4.44,
+  "end": 6.88,
+  "text": " qui font avancer notre société ?",
+  "words": [
+   {
+    "w": " qui",
+    "s": 4.44,
+    "e": 5.04
+   },
+   {
+    "w": " font",
+    "s": 5.04,
+    "e": 5.26
+   },
+   {
+    "w": " avancer",
+    "s": 5.26,
+    "e": 5.64
+   },
+   {
+    "w": " notre",
+    "s": 5.64,
+    "e": 5.86
+   },
+   {
+    "w": " société",
+    "s": 5.86,
+    "e": 6.36
+   },
+   {
+    "w": " ?",
+    "s": 6.36,
+    "e": 6.88
+   }
+  ]
+ },
+ {
+  "start": 6.88,
+  "end": 12.0,
+  "text": " Découvrez Afrique Arcancielle Guinée, une ONG communautaire créée en 2007, engagée",
+  "words": [
+   {
+    "w": " Découvrez",
+    "s": 6.88,
+    "e": 7.42
+   },
+   {
+    "w": " Afrique",
+    "s": 7.42,
+    "e": 7.84
+   },
+   {
+    "w": " Arcancielle",
+    "s": 7.84,
+    "e": 8.44
+   },
+   {
+    "w": " Guinée,",
+    "s": 8.44,
+    "e": 8.78
+   },
+   {
+    "w": " une",
+    "s": 9.1,
+    "e": 9.3
+   },
+   {
+    "w": " ONG",
+    "s": 9.3,
+    "e": 9.62
+   },
+   {
+    "w": " communautaire",
+    "s": 9.62,
+    "e": 10.22
+   },
+   {
+    "w": " créée",
+    "s": 10.22,
+    "e": 10.58
+   },
+   {
+    "w": " en",
+    "s": 10.58,
+    "e": 10.7
+   },
+   {
+    "w": " 2007,",
+    "s": 10.7,
+    "e": 11.24
+   },
+   {
+    "w": " engagée",
+    "s": 11.64,
+    "e": 12.0
+   }
+  ]
+ },
+ {
+  "start": 12.0,
+  "end": 15.9,
+  "text": " dans la défense des droits humains et la lutte contre le VIH et les infections sexuellement",
+  "words": [
+   {
+    "w": " dans",
+    "s": 12.0,
+    "e": 12.12
+   },
+   {
+    "w": " la",
+    "s": 12.12,
+    "e": 12.22
+   },
+   {
+    "w": " défense",
+    "s": 12.22,
+    "e": 12.56
+   },
+   {
+    "w": " des",
+    "s": 12.56,
+    "e": 12.72
+   },
+   {
+    "w": " droits",
+    "s": 12.72,
+    "e": 12.94
+   },
+   {
+    "w": " humains",
+    "s": 12.94,
+    "e": 13.32
+   },
+   {
+    "w": " et",
+    "s": 13.32,
+    "e": 13.48
+   },
+   {
+    "w": " la",
+    "s": 13.48,
+    "e": 13.6
+   },
+   {
+    "w": " lutte",
+    "s": 13.6,
+    "e": 13.86
+   },
+   {
+    "w": " contre",
+    "s": 13.86,
+    "e": 14.06
+   },
+   {
+    "w": " le",
+    "s": 14.06,
+    "e": 14.26
+   },
+   {
+    "w": " VIH",
+    "s": 14.26,
+    "e": 14.78
+   },
+   {
+    "w": " et",
+    "s": 14.78,
+    "e": 14.92
+   },
+   {
+    "w": " les",
+    "s": 14.92,
+    "e": 15.06
+   },
+   {
+    "w": " infections",
+    "s": 15.06,
+    "e": 15.36
+   },
+   {
+    "w": " sexuellement",
+    "s": 15.36,
+    "e": 15.9
+   }
+  ]
+ },
+ {
+  "start": 15.9,
+  "end": 16.6,
+  "text": " transmissibles.",
+  "words": [
+   {
+    "w": " transmissibles.",
+    "s": 15.9,
+    "e": 16.6
+   }
+  ]
+ },
+ {
+  "start": 17.04,
+  "end": 20.84,
+  "text": " Depuis plus de 15 ans, l'organisation oeuvre pour une société plus inclusive,",
+  "words": [
+   {
+    "w": " Depuis",
+    "s": 17.04,
+    "e": 17.28
+   },
+   {
+    "w": " plus",
+    "s": 17.28,
+    "e": 17.46
+   },
+   {
+    "w": " de",
+    "s": 17.46,
+    "e": 17.58
+   },
+   {
+    "w": " 15",
+    "s": 17.58,
+    "e": 17.86
+   },
+   {
+    "w": " ans,",
+    "s": 17.86,
+    "e": 18.08
+   },
+   {
+    "w": " l",
+    "s": 18.44,
+    "e": 18.5
+   },
+   {
+    "w": "'organisation",
+    "s": 18.5,
+    "e": 18.98
+   },
+   {
+    "w": " oeuvre",
+    "s": 18.98,
+    "e": 19.34
+   },
+   {
+    "w": " pour",
+    "s": 19.34,
+    "e": 19.58
+   },
+   {
+    "w": " une",
+    "s": 19.58,
+    "e": 19.7
+   },
+   {
+    "w": " société",
+    "s": 19.7,
+    "e": 20.0
+   },
+   {
+    "w": " plus",
+    "s": 20.0,
+    "e": 20.32
+   },
+   {
+    "w": " inclusive,",
+    "s": 20.32,
+    "e": 20.84
+   }
+  ]
+ },
+ {
+  "start": 21.14,
+  "end": 25.52,
+  "text": " où chaque personne bénéficie d'un accès équitable au soin, au service et au respect",
+  "words": [
+   {
+    "w": " où",
+    "s": 21.14,
+    "e": 21.34
+   },
+   {
+    "w": " chaque",
+    "s": 21.34,
+    "e": 21.56
+   },
+   {
+    "w": " personne",
+    "s": 21.56,
+    "e": 21.98
+   },
+   {
+    "w": " bénéficie",
+    "s": 21.98,
+    "e": 22.54
+   },
+   {
+    "w": " d",
+    "s": 22.54,
+    "e": 22.66
+   },
+   {
+    "w": "'un",
+    "s": 22.66,
+    "e": 22.72
+   },
+   {
+    "w": " accès",
+    "s": 22.72,
+    "e": 23.02
+   },
+   {
+    "w": " équitable",
+    "s": 23.02,
+    "e": 23.52
+   },
+   {
+    "w": " au",
+    "s": 23.52,
+    "e": 23.66
+   },
+   {
+    "w": " soin,",
+    "s": 23.66,
+    "e": 23.98
+   },
+   {
+    "w": " au",
+    "s": 24.34,
+    "e": 24.38
+   },
+   {
+    "w": " service",
+    "s": 24.38,
+    "e": 24.74
+   },
+   {
+    "w": " et",
+    "s": 24.74,
+    "e": 25.12
+   },
+   {
+    "w": " au",
+    "s": 25.12,
+    "e": 25.28
+   },
+   {
+    "w": " respect",
+    "s": 25.28,
+    "e": 25.52
+   }
+  ]
+ },
+ {
+  "start": 25.52,
+  "end": 26.22,
+  "text": " de sa dignité.",
+  "words": [
+   {
+    "w": " de",
+    "s": 25.52,
+    "e": 25.68
+   },
+   {
+    "w": " sa",
+    "s": 25.68,
+    "e": 25.8
+   },
+   {
+    "w": " dignité.",
+    "s": 25.8,
+    "e": 26.22
+   }
+  ]
+ },
+ {
+  "start": 26.22,
+  "end": 31.34,
+  "text": " De la sensibilisation au plaidoyer, en passant par le renforcement des capacités et l'autonomisation",
+  "words": [
+   {
+    "w": " De",
+    "s": 26.22,
+    "e": 26.72
+   },
+   {
+    "w": " la",
+    "s": 26.72,
+    "e": 26.84
+   },
+   {
+    "w": " sensibilisation",
+    "s": 26.84,
+    "e": 27.56
+   },
+   {
+    "w": " au",
+    "s": 27.56,
+    "e": 27.84
+   },
+   {
+    "w": " plaidoyer,",
+    "s": 27.84,
+    "e": 28.36
+   },
+   {
+    "w": " en",
+    "s": 28.68,
+    "e": 28.78
+   },
+   {
+    "w": " passant",
+    "s": 28.78,
+    "e": 29.02
+   },
+   {
+    "w": " par",
+    "s": 29.02,
+    "e": 29.18
+   },
+   {
+    "w": " le",
+    "s": 29.18,
+    "e": 29.3
+   },
+   {
+    "w": " renforcement",
+    "s": 29.3,
+    "e": 29.72
+   },
+   {
+    "w": " des",
+    "s": 29.72,
+    "e": 29.96
+   },
+   {
+    "w": " capacités",
+    "s": 29.96,
+    "e": 30.52
+   },
+   {
+    "w": " et",
+    "s": 30.52,
+    "e": 30.76
+   },
+   {
+    "w": " l",
+    "s": 30.76,
+    "e": 30.88
+   },
+   {
+    "w": "'autonomisation",
+    "s": 30.88,
+    "e": 31.34
+   }
+  ]
+ },
+ {
+  "start": 31.34,
+  "end": 35.32,
+  "text": " des communautés, ces actions contribuent à bâtir un avenir plus solidaire.",
+  "words": [
+   {
+    "w": " des",
+    "s": 31.34,
+    "e": 31.64
+   },
+   {
+    "w": " communautés,",
+    "s": 31.64,
+    "e": 32.22
+   },
+   {
+    "w": " ces",
+    "s": 32.7,
+    "e": 32.78
+   },
+   {
+    "w": " actions",
+    "s": 32.78,
+    "e": 33.06
+   },
+   {
+    "w": " contribuent",
+    "s": 33.06,
+    "e": 33.6
+   },
+   {
+    "w": " à",
+    "s": 33.6,
+    "e": 33.72
+   },
+   {
+    "w": " bâtir",
+    "s": 33.72,
+    "e": 34.0
+   },
+   {
+    "w": " un",
+    "s": 34.0,
+    "e": 34.18
+   },
+   {
+    "w": " avenir",
+    "s": 34.18,
+    "e": 34.56
+   },
+   {
+    "w": " plus",
+    "s": 34.56,
+    "e": 34.78
+   },
+   {
+    "w": " solidaire.",
+    "s": 34.78,
+    "e": 35.32
+   }
+  ]
+ },
+ {
+  "start": 35.72,
+  "end": 40.08,
+  "text": " Pour valoriser cet engagement, DigitalX a conçu un site web institutionnel moderne,",
+  "words": [
+   {
+    "w": " Pour",
+    "s": 35.72,
+    "e": 35.82
+   },
+   {
+    "w": " valoriser",
+    "s": 35.82,
+    "e": 36.24
+   },
+   {
+    "w": " cet",
+    "s": 36.24,
+    "e": 36.42
+   },
+   {
+    "w": " engagement,",
+    "s": 36.42,
+    "e": 36.72
+   },
+   {
+    "w": " DigitalX",
+    "s": 37.28,
+    "e": 37.76
+   },
+   {
+    "w": " a",
+    "s": 37.76,
+    "e": 37.9
+   },
+   {
+    "w": " conçu",
+    "s": 37.9,
+    "e": 38.2
+   },
+   {
+    "w": " un",
+    "s": 38.2,
+    "e": 38.34
+   },
+   {
+    "w": " site",
+    "s": 38.34,
+    "e": 38.48
+   },
+   {
+    "w": " web",
+    "s": 38.48,
+    "e": 38.68
+   },
+   {
+    "w": " institutionnel",
+    "s": 38.68,
+    "e": 39.52
+   },
+   {
+    "w": " moderne,",
+    "s": 39.52,
+    "e": 40.08
+   }
+  ]
+ },
+ {
+  "start": 40.3,
+  "end": 41.68,
+  "text": " accessible et responsif.",
+  "words": [
+   {
+    "w": " accessible",
+    "s": 40.3,
+    "e": 40.76
+   },
+   {
+    "w": " et",
+    "s": 40.76,
+    "e": 41.08
+   },
+   {
+    "w": " responsif.",
+    "s": 41.08,
+    "e": 41.68
+   }
+  ]
+ },
+ {
+  "start": 42.0,
+  "end": 46.32,
+  "text": " Une plateforme qui présente l'identité de l'ONG, ses missions, ses domaines d'intervention,",
+  "words": [
+   {
+    "w": " Une",
+    "s": 42.0,
+    "e": 42.16
+   },
+   {
+    "w": " plateforme",
+    "s": 42.16,
+    "e": 42.62
+   },
+   {
+    "w": " qui",
+    "s": 42.62,
+    "e": 42.76
+   },
+   {
+    "w": " présente",
+    "s": 42.76,
+    "e": 43.12
+   },
+   {
+    "w": " l",
+    "s": 43.12,
+    "e": 43.3
+   },
+   {
+    "w": "'identité",
+    "s": 43.3,
+    "e": 43.66
+   },
+   {
+    "w": " de",
+    "s": 43.66,
+    "e": 43.82
+   },
+   {
+    "w": " l",
+    "s": 43.82,
+    "e": 43.9
+   },
+   {
+    "w": "'ONG,",
+    "s": 43.9,
+    "e": 44.28
+   },
+   {
+    "w": " ses",
+    "s": 44.58,
+    "e": 44.68
+   },
+   {
+    "w": " missions,",
+    "s": 44.68,
+    "e": 45.02
+   },
+   {
+    "w": " ses",
+    "s": 45.42,
+    "e": 45.5
+   },
+   {
+    "w": " domaines",
+    "s": 45.5,
+    "e": 45.76
+   },
+   {
+    "w": " d",
+    "s": 45.76,
+    "e": 45.88
+   },
+   {
+    "w": "'intervention,",
+    "s": 45.88,
+    "e": 46.32
+   }
+  ]
+ },
+ {
+  "start": 46.76,
+  "end": 49.08,
+  "text": " ses programmes, ses partenaires et ses initiatives.",
+  "words": [
+   {
+    "w": " ses",
+    "s": 46.76,
+    "e": 46.88
+   },
+   {
+    "w": " programmes,",
+    "s": 46.88,
+    "e": 47.22
+   },
+   {
+    "w": " ses",
+    "s": 47.64,
+    "e": 47.74
+   },
+   {
+    "w": " partenaires",
+    "s": 47.74,
+    "e": 48.24
+   },
+   {
+    "w": " et",
+    "s": 48.24,
+    "e": 48.54
+   },
+   {
+    "w": " ses",
+    "s": 48.54,
+    "e": 48.66
+   },
+   {
+    "w": " initiatives.",
+    "s": 48.66,
+    "e": 49.08
+   }
+  ]
+ },
+ {
+  "start": 49.72,
+  "end": 54.620000000000005,
+  "text": " Une présence digitale pensée pour informer, sensibiliser, mobiliser et renforcer la",
+  "words": [
+   {
+    "w": " Une",
+    "s": 49.72,
+    "e": 49.84
+   },
+   {
+    "w": " présence",
+    "s": 49.84,
+    "e": 50.14
+   },
+   {
+    "w": " digitale",
+    "s": 50.14,
+    "e": 50.66
+   },
+   {
+    "w": " pensée",
+    "s": 50.66,
+    "e": 51.04
+   },
+   {
+    "w": " pour",
+    "s": 51.04,
+    "e": 51.2
+   },
+   {
+    "w": " informer,",
+    "s": 51.2,
+    "e": 51.82
+   },
+   {
+    "w": " sensibiliser,",
+    "s": 52.16,
+    "e": 52.78
+   },
+   {
+    "w": " mobiliser",
+    "s": 53.18,
+    "e": 53.74
+   },
+   {
+    "w": " et",
+    "s": 53.74,
+    "e": 53.98
+   },
+   {
+    "w": " renforcer",
+    "s": 53.98,
+    "e": 54.48
+   },
+   {
+    "w": " la",
+    "s": 54.48,
+    "e": 54.8
+   }
+  ]
+ },
+ {
+  "start": 54.8,
+  "end": 55.7,
+  "text": " sensibilité de ces actions.",
+  "words": [
+   {
+    "w": " sensibilité",
+    "s": 54.8,
+    "e": 55.18
+   },
+   {
+    "w": " de",
+    "s": 55.18,
+    "e": 55.3
+   },
+   {
+    "w": " ces",
+    "s": 55.3,
+    "e": 55.42
+   },
+   {
+    "w": " actions.",
+    "s": 55.42,
+    "e": 55.7
+   }
+  ]
+ },
+ {
+  "start": 56.18,
+  "end": 59.9,
+  "text": " Votre organisation mérite également une présence digitale à la hauteur de sa mission.",
+  "words": [
+   {
+    "w": " Votre",
+    "s": 56.18,
+    "e": 56.42
+   },
+   {
+    "w": " organisation",
+    "s": 56.42,
+    "e": 56.86
+   },
+   {
+    "w": " mérite",
+    "s": 56.86,
+    "e": 57.38
+   },
+   {
+    "w": " également",
+    "s": 57.38,
+    "e": 57.76
+   },
+   {
+    "w": " une",
+    "s": 57.76,
+    "e": 57.98
+   },
+   {
+    "w": " présence",
+    "s": 57.98,
+    "e": 58.32
+   },
+   {
+    "w": " digitale",
+    "s": 58.32,
+    "e": 58.84
+   },
+   {
+    "w": " à",
+    "s": 58.84,
+    "e": 58.98
+   },
+   {
+    "w": " la",
+    "s": 58.98,
+    "e": 59.04
+   },
+   {
+    "w": " hauteur",
+    "s": 59.04,
+    "e": 59.36
+   },
+   {
+    "w": " de",
+    "s": 59.36,
+    "e": 59.52
+   },
+   {
+    "w": " sa",
+    "s": 59.52,
+    "e": 59.64
+   },
+   {
+    "w": " mission.",
+    "s": 59.64,
+    "e": 59.9
+   }
+  ]
+ },
+ {
+  "start": 60.34,
+  "end": 63.1,
+  "text": " Avec DigitalX, donnez vie à vos projets numériques.",
+  "words": [
+   {
+    "w": " Avec",
+    "s": 60.34,
+    "e": 60.56
+   },
+   {
+    "w": " DigitalX,",
+    "s": 60.56,
+    "e": 61.2
+   },
+   {
+    "w": " donnez",
+    "s": 61.54,
+    "e": 61.82
+   },
+   {
+    "w": " vie",
+    "s": 61.82,
+    "e": 62.06
+   },
+   {
+    "w": " à",
+    "s": 62.06,
+    "e": 62.2
+   },
+   {
+    "w": " vos",
+    "s": 62.2,
+    "e": 62.3
+   },
+   {
+    "w": " projets",
+    "s": 62.3,
+    "e": 62.54
+   },
+   {
+    "w": " numériques.",
+    "s": 62.54,
+    "e": 63.1
+   }
+  ]
+ },
+ {
+  "start": 63.38,
+  "end": 65.08,
+  "text": " Demandez votre vie dès maintenant !",
+  "words": [
+   {
+    "w": " Demandez",
+    "s": 63.38,
+    "e": 63.76
+   },
+   {
+    "w": " votre",
+    "s": 63.76,
+    "e": 63.92
+   },
+   {
+    "w": " vie",
+    "s": 63.92,
+    "e": 64.24
+   },
+   {
+    "w": " dès",
+    "s": 64.24,
+    "e": 64.52
+   },
+   {
+    "w": " maintenant",
+    "s": 64.52,
+    "e": 64.82
+   },
+   {
+    "w": " !",
+    "s": 64.82,
+    "e": 65.08
+   }
+  ]
+ }
+]

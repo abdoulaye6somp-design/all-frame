@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Assemblage final : vidéo 4K + mix audio → MP4 4K, version 1080×1920 et image d'aperçu.
-#   ./scripts/finalize.sh [presentation|janvier|priorites|rseg|nimba]   (par défaut : presentation)
+#   ./scripts/finalize.sh [presentation|janvier|priorites|rseg|nimba|arc]   (par défaut : presentation)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 V=${1:-presentation}
@@ -15,6 +15,8 @@ case "$V" in
                 TITLE="Digitalux — Projet site web RSEG" ;;
   nimba)        NAME=Digitalux_projet_Nimba_9x16; PNG=Digitalux_projet_Nimba_apercu_fin.png; AT=64.5
                 TITLE="Digitalux — Projet site web Group Nimba Ressources Company SA" ;;
+  arc)          NAME=Digitalux_projet_Arc-en-ciel_Guinee_9x16; PNG=Digitalux_projet_Arc-en-ciel_Guinee_apercu_fin.png; AT=67.0
+                TITLE="Digitalux — Projet site web Afrique Arc-en-ciel Guinée" ;;
   *) echo "vidéo inconnue : $V" >&2; exit 1 ;;
 esac
 VID=out/seg/$V/video_4k_noaudio.mp4; A=out/mix_$V.wav
