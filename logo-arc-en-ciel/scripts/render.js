@@ -1,4 +1,6 @@
-// Rendu image par image de build/logo.html (scène 1920×1080, facteur 2 → 3840×2160).
+// Rendu image par image des pages d'animation (facteur 2) :
+//   FORMAT=16x9 (défaut) → build/logo.html, scène 1920×1080 → 3840×2160
+//   FORMAT=9x16          → build/logo_9x16.html, scène 1080×1920 → 2160×3840
 //   node scripts/render.js stills <dossier> <scale> t1 t2 ...    → PNG aux instants donnés (contrôle)
 //   node scripts/render.js video <fichier.mp4> <scale> <i0> <i1> → images i0..i1-1, encodées en H.264
 //   node scripts/render.js info                                   → durée + repères sonores (JSON)
@@ -8,11 +10,13 @@ const path = require('path');
 const fs = require('fs');
 
 const FPS = 30;
-const page_url = 'file://' + path.resolve(__dirname, '../build/logo.html');
+const FMT = { '16x9': ['logo.html', 1920, 1080], '9x16': ['logo_9x16.html', 1080, 1920] }[process.env.FORMAT || '16x9'];
+if (!FMT) throw new Error('FORMAT inconnu : ' + process.env.FORMAT);
+const page_url = 'file://' + path.resolve(__dirname, '../build', FMT[0]);
 
 async function open(scale) {
   const browser = await chromium.launch({ args: ['--disable-gpu-vsync', '--font-render-hinting=none'] });
-  const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: scale });
+  const page = await browser.newPage({ viewport: { width: FMT[1], height: FMT[2] }, deviceScaleFactor: scale });
   page.on('pageerror', (e) => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
   page.on('console', (m) => { if (m.type() === 'error') console.error('console:', m.text()); });
   await page.goto(page_url);

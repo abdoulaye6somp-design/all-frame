@@ -1,7 +1,9 @@
-/* Afrique Arc-en-ciel Guinée — animation du logo (16:9 : scène 1920×1080 CSS, rendue ×2 = 3840×2160, 30 i/s).
+/* Afrique Arc-en-ciel Guinée — animation du logo, 30 i/s, rendue ×2 :
+     16:9 → scène 1920×1080 CSS = 3840×2160 ; 9:16 → scène 1080×1920 CSS = 2160×3840 (window.FORMAT).
    Le logo est le fichier officiel, découpé par scripts/split_logo.py en calques sans retouche : six arcs,
    la carte de l'Afrique et les lettres du logotype. Chaque calque est révélé ou déplacé, puis reprend sa place
-   exacte : l'image finale est le logo d'origine, intact, au pixel près (1 px du fichier = 1 px en 4K).
+   exacte ; une fois tout en place, le fichier d'origine entier remplace les calques. En 16:9, l'image finale est
+   le logo au pixel près (1 px du fichier = 1 px en 4K) ; en 9:16, le même fichier réduit à 90 % (zone de protection).
    Idée : « des couleurs différentes qui convergent vers un même point » (charte, p. 6). Six filets de lumière
    venus d'horizons différents se rejoignent au point de contact des six cercles, la lumière s'ouvre, et chaque
    filet devient son arc, qui vient entourer l'Afrique.
@@ -15,6 +17,8 @@
   const PAL = ['#FF1616', '#EC058E', '#EFD109', '#2DCF42', '#38B6FF', '#A73DE2'];   // de l'extérieur vers l'intérieur
   const SLOGAN = ['Où', 'la', 'diversité', 'est', 'respectée', 'et', 'protégée.'];
 
+  const F = window.FORMAT;
+  const W = F.W, H = F.H, CX = W / 2, CY = H / 2;
   const M = window.MANIFEST, IMG = window.LAYERS;
   const L = Object.fromEntries(M.layers.map((e) => [e.name, e]));
   const stage = document.getElementById('stage');
@@ -43,25 +47,27 @@
   }
 
   // ── Mise en page finale : logo centré, slogan et filet arc-en-ciel dessous ──
-  const K = 0.5;                                 // 1 px du fichier logo = 0,5 px CSS = 1 px en 4K
+  const K = F.K;                                 // 16:9 : 1 px du fichier = 0,5 px CSS = 1 px en 4K ; 9:16 : 0,45 (0,9 px en 4K)
   const LW = M.width * K, LH = M.height * K;
-  const SL_SIZE = 40, SL_LH = 50, GAP1 = 64, GAP2 = 34, FIL_H = 6, FIL_W = 216;   // écart logo/slogan > zone de protection (x ≈ 50 px)
+  const { SL_SIZE, SL_LH, GAP1, GAP2, FIL_W } = F, FIL_H = 6;   // écart logo/slogan > zone de protection (x ≈ 100 px du fichier)
   const GH = LH + GAP1 + SL_LH + GAP2 + FIL_H;
-  const LX = (1920 - LW) / 2, LY = Math.round((1080 - GH) / 2);
+  const LX = (W - LW) / 2, LY = Math.round((H - GH) / 2);
   const SL_Y = Math.round(LY + LH + GAP1), FIL_Y = SL_Y + SL_LH + GAP2;
   const toWorld = (x, y) => [LX + x * K, LY + y * K];           // fichier logo → scène
 
-  // Caméra : le point (fx, fy) de la scène est affiché au centre de l'écran, à l'échelle s (jamais au-delà de 1)
+  // Caméra : le point (fx, fy) de la scène est affiché au centre de l'écran, à l'échelle s
+  // (jamais au-delà de la taille réelle du fichier : s·K ≤ 0,5)
   const a0 = L.arc_0;
   const SYM_C = toWorld(a0.x + a0.w / 2, a0.y + a0.h / 2);      // centre du symbole
   const LOGO_C = [LX + LW / 2, LY + LH / 2];
-  const CAM = { fx: SYM_C[0], fy: SYM_C[1], s: 0.965 };
-  const camT = () => `translate(${960 - CAM.s * CAM.fx}px,${540 - CAM.s * CAM.fy}px) scale(${CAM.s})`;
-  const toScreen = (wx, wy) => [960 + CAM.s * (wx - CAM.fx), 540 + CAM.s * (wy - CAM.fy)];
-  const fromScreen = (sx, sy) => [CAM.fx + (sx - 960) / CAM.s, CAM.fy + (sy - 540) / CAM.s];
+  const CAM = { fx: SYM_C[0], fy: SYM_C[1], s: F.S0 };
+  const camT = () => `translate(${CX - CAM.s * CAM.fx}px,${CY - CAM.s * CAM.fy}px) scale(${CAM.s})`;
+  const toScreen = (wx, wy) => [CX + CAM.s * (wx - CAM.fx), CY + CAM.s * (wy - CAM.fy)];
+  const fromScreen = (sx, sy) => [CAM.fx + (sx - CX) / CAM.s, CAM.fy + (sy - CY) / CAM.s];
+  const P = toScreen(...toWorld(L.arc_3.cx + L.arc_3.r, L.arc_3.cy));   // point de convergence (écran)
 
   // ── Monde clair (logo couleur sur fond blanc, version principale de la charte) ──
-  const world = D(stage, 'left:0;top:0;width:1920px;height:1080px;transform-origin:0 0');
+  const world = D(stage, `left:0;top:0;width:${W}px;height:${H}px;transform-origin:0 0`);
   const logo = D(world, `left:${LX}px;top:${LY}px;width:${M.width}px;height:${M.height}px;transform-origin:0 0;transform:scale(${K})`);
   const symbol = D(logo, `left:0;top:0;width:${M.split}px;height:${M.height}px;transform-origin:${SYM_C[0] - LX}px ${SYM_C[1] - LY}px`);
   symbol.style.transformOrigin = `${a0.x + a0.w / 2}px ${a0.y + a0.h / 2}px`;
@@ -88,6 +94,20 @@
     els.forEach(({ e, im }) => gsap.set(im, { y: y1 - e.y + 8 }));
     return els;
   });
+  // Logo entier : remplace les calques une fois tout en place (aucune jointure entre calques).
+  // 16:9 : le fichier d'origine, dans le repère du logo ; 9:16 : le fichier réduit à 90 %, affiché à 1:1 en 4K.
+  const full = document.createElement('img');
+  full.src = window.FULL;
+  full.className = 'lay';
+  if (F.FULL_PX) {
+    full.style.cssText = `left:${LX}px;top:${LY}px;width:${F.FULL_PX[0] / 2}px;height:${F.FULL_PX[1] / 2}px;visibility:hidden`;
+    world.appendChild(full);
+  } else {
+    full.style.cssText = `left:0;top:0;width:${M.width}px;height:${M.height}px;visibility:hidden`;
+    logo.appendChild(full);
+  }
+  DECODES.push(full.decode());
+  const parts0 = [symbol, ...logo.querySelectorAll('.clip')];
   // Rappel « Guinée » : onde violette depuis la Guinée, dans la carte (sans toucher au logo)
   const GUI = [578, 456];
   const ring = D(logo, `left:${GUI[0] - 60}px;top:${GUI[1] - 60}px;width:120px;height:120px;border-radius:50%;border:4px solid ${VIOLET}`);
@@ -104,7 +124,7 @@
     if (i < SLOGAN.length - 1) sl.appendChild(document.createTextNode(' '));
     return s;
   });
-  const fil = D(world, `left:${960 - FIL_W / 2}px;top:${FIL_Y}px;width:${FIL_W}px;height:${FIL_H}px;display:flex`);
+  const fil = D(world, `left:${CX - FIL_W / 2}px;top:${FIL_Y}px;width:${FIL_W}px;height:${FIL_H}px;display:flex`);
   const bands = PAL.map((c) => {
     const b = D(fil, `position:relative;flex:1;height:${FIL_H}px;background:${c};transform-origin:0 50%`, '');
     gsap.set(b, { scaleX: 0 });
@@ -112,11 +132,12 @@
   });
 
   // ── Nuit d'ouverture (bleu nuit), avec les filets de lumière ────────────
-  const night = D(stage, 'left:0;top:0;width:1920px;height:1080px;z-index:10;background:radial-gradient(ellipse 72% 78% at 63% 50%,#1B3B8E 0%,#0F286B 52%,#0A1D50 100%)');
-  const parts = D(night, 'left:0;top:0;width:1920px;height:1080px');
-  const world2 = D(night, 'left:0;top:0;width:1920px;height:1080px;transform-origin:0 0');
+  const FULLSZ = `left:0;top:0;width:${W}px;height:${H}px`;
+  const night = D(stage, `${FULLSZ};z-index:10;background:radial-gradient(${F.NIGHT_ELL} at ${(P[0] / W * 100).toFixed(1)}% ${(P[1] / H * 100).toFixed(1)}%,#1B3B8E 0%,#0F286B 52%,#0A1D50 100%)`);
+  const parts = D(night, FULLSZ);
+  const world2 = D(night, `${FULLSZ};transform-origin:0 0`);
   const logo2 = D(world2, `left:${LX}px;top:${LY}px;width:${M.width}px;height:${M.height}px;transform-origin:0 0;transform:scale(${K})`);
-  const black = D(night, 'left:0;top:0;width:1920px;height:1080px;background:#050B22');
+  const black = D(night, `${FULLSZ};background:#050B22`);
 
   // Poussière de lumière, très discrète (positions déterministes)
   let seed = 20261209;
@@ -124,7 +145,7 @@
   const DUST = Array.from({ length: 46 }, () => {
     const sz = 1.4 + rnd() * 2.6;
     const e = D(parts, `left:0;top:0;width:${sz}px;height:${sz}px;border-radius:50%;background:#fff`);
-    return { e, x: rnd() * 2000 - 40, y: rnd() * 1120 - 20, vx: -(5 + rnd() * 16), vy: -(2 + rnd() * 8), o: 0.07 + rnd() * 0.22, f: 0.4 + rnd() * 0.9, ph: rnd() * 6.3 };
+    return { e, x: rnd() * (W + 80) - 40, y: rnd() * (H + 40) - 20, vx: -(5 + rnd() * 16), vy: -(2 + rnd() * 8), o: 0.07 + rnd() * 0.22, f: 0.4 + rnd() * 0.9, ph: rnd() * 6.3 };
   });
 
   // Filets : courbes de Bézier venues de bords différents, qui arrivent verticalement au point de contact
@@ -135,10 +156,7 @@
   const svgCore = mk('svg', { width: M.width, height: M.height, style: 'position:absolute;left:0;top:0;overflow:visible' }, logo2);
   const toSrc = (sx, sy) => { const [wx, wy] = fromScreen(sx, sy); return [(wx - LX) / K, (wy - LY) / K]; };
   const U = 1 / (CAM.s * K);                     // 1 px écran en unités du fichier logo
-  const ROUTES = [                               // départ (écran), point de contrôle (écran), remontée sous le point d'arrivée (px écran)
-    [[1990, -70], [1790, 820], 430], [[2020, 650], [1660, 1010], 330], [[1830, 1160], [1560, 930], 270],
-    [[1300, 1160], [1290, 1010], 220], [[990, 1160], [1060, 930], 300], [[620, 1130], [860, 1060], 400],
-  ];
+  const ROUTES = F.ROUTES;                       // départ (écran), point de contrôle (écran), remontée sous le point d'arrivée (px écran)
   const T_START = [0.30, 0.44, 0.37, 0.54, 0.41, 0.49];
   const T_ARRIVE = [1.90, 1.93, 1.91, 1.94, 1.92, 1.95];
   const DASH = [[560, 0.22, 3.0], [250, 0.55, 3.6], [80, 1.0, 4.6]];   // longueur (px écran), opacité, épaisseur
@@ -152,7 +170,6 @@
     const Ltot = core[0].getTotalLength();
     return { glow, core, Ltot, t0: T_START[i], ta: T_ARRIVE[i], E };
   });
-  const P = toScreen(...toWorld(arcs[3].e.cx + arcs[3].e.r, arcs[3].e.cy));   // point de convergence (écran)
   const flash = D(night, `left:${P[0] - 300}px;top:${P[1] - 300}px;width:600px;height:600px;border-radius:50%;` +
     'background:radial-gradient(circle,rgba(255,255,255,1) 0%,rgba(255,255,255,.85) 12%,rgba(255,255,255,.25) 38%,rgba(255,255,255,0) 70%)');
   gsap.set(flash, { scale: 0.05, opacity: 0 });
@@ -203,7 +220,10 @@
   // ═════════════════════════════════════════════════════════════════════
   // SCÈNE 4 — Le slogan apparaît sous le logo (5,55 → 7 s)
   // ═════════════════════════════════════════════════════════════════════
-  tl.to(CAM, { fy: 540, fx: 960, duration: 1.15, ease: 'power3.inOut' }, 5.55);
+  tl.to(CAM, { fy: CY, fx: CX, duration: 1.15, ease: 'power3.inOut' }, 5.55);
+  // Tout est en place (arcs, Afrique, lettres, onde) : le fichier d'origine entier prend le relais
+  tl.set(full, { visibility: 'visible' }, 6.3);
+  tl.set(parts0, { opacity: 0 }, 6.3);   // opacité (et non visibility, que les arcs redéfinissent à chaque image)
   words.forEach((w, i) => {
     gsap.set(w, { opacity: 0, y: 22, filter: 'blur(6px)' });
     tl.to(w, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.9, ease: 'expo.out' }, 5.85 + i * 0.075);
@@ -217,7 +237,7 @@
   bands.forEach((b, i) => tl.to(b, { scaleX: 1, duration: 0.34, ease: 'power2.out' }, 6.85 + i * 0.06));
   sfx('filet', 6.85);
   sfx('final', 7.35);
-  // Lente avancée de la caméra, de 0,965 à 1 (taille réelle du logo), puis plan fixe
+  // Lent mouvement de caméra jusqu'à l'échelle 1 (taille finale du logo), puis plan fixe
   tl.to(CAM, { s: 1, duration: 7.1, ease: 'sine.inOut' }, 2.5);
   tl.set({}, {}, DUR);
 
@@ -244,7 +264,8 @@
     });
     // Poussière
     DUST.forEach((p) => {
-      const x = ((p.x + p.vx * t) % 2000 + 2000) % 2000 - 40, y = ((p.y + p.vy * t) % 1120 + 1120) % 1120 - 20;
+      const DW = W + 80, DH = H + 40;
+      const x = ((p.x + p.vx * t) % DW + DW) % DW - 40, y = ((p.y + p.vy * t) % DH + DH) % DH - 20;
       p.e.style.transform = `translate(${x}px,${y}px)`;
       p.e.style.opacity = (p.o * (0.65 + 0.35 * Math.sin(p.f * t * 6.283 + p.ph))).toFixed(3);
     });
