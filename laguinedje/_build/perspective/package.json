@@ -1,0 +1,6 @@
+{
+  "name": "laguinedje-perspective",
+  "private": true,
+  "description": "Rendu 3D en perspective du logo LAGUINEDJE (three.js dans Chromium headless)",
+  "dependencies": { "three": "^0.170.0" }
+}

@@ -26,6 +26,7 @@
   .big .img { height: 520px; } .big img { height: 470px; }
   .small .img { height: 300px; } .small img { height: 262px; }
   .big img.d3 { height: 520px; } .small img.d3 { height: 290px; }
+  .persp img { display: block; width: 100%; height: 553px; object-fit: cover; }
   .zoom .img { height: 380px; background: #fff; } .zoom img { width: 100%; height: 380px; object-fit: cover; }
   .dark .cap { background: rgba(11,15,25,.75); color: #fff; }
   .note { margin-top: 12px; color: var(--mute); font-size: 15px; line-height: 1.55; max-width: 1200px; }
@@ -88,7 +89,17 @@
   </section>
 
   <section>
-    <h2>03 <b>Déclinaisons vectorielles</b></h2>
+    <h2>03 <b>Vue 3D en perspective</b></h2>
+    <div class="grid g3">
+      <div class="tile persp"><img src="../03-3d/perspective/maquette-mur-clair.jpg"><span class="cap">Mur clair · version principale</span></div>
+      <div class="tile persp dark"><img src="../03-3d/perspective/maquette-mur-sombre.jpg"><span class="cap">Mur sombre · poisson et texte blancs</span></div>
+      <div class="tile persp dark"><img src="../03-3d/perspective/maquette-mur-sombre-poisson-noir.jpg"><span class="cap">Mur sombre · version principale</span></div>
+    </div>
+    <p class="note">Les tracés vectoriels sont extrudés en volume réel : épaisseur, biseaux, finition laquée brillante, logo fixé à quelques centimètres du mur avec ombre portée. Le poisson ressort davantage que les arcs et le texte. Les PNG transparents de cette vue sont fournis pour vos propres maquettes (enseigne, vitrine, véhicule, vidéo).</p>
+  </section>
+
+  <section>
+    <h2>04 <b>Déclinaisons vectorielles</b></h2>
     <div class="grid g6">
       <div class="tile small bg-white"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-couleur-fond-clair.svg"></div><span class="cap">Couleur · fond clair</span></div>
       <div class="tile small dark bg-noir"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-couleur-fond-sombre.svg"></div><span class="cap">Couleur · fond sombre</span></div>
@@ -100,7 +111,7 @@
   </section>
 
   <section>
-    <h2>04 <b>Couleurs</b></h2>
+    <h2>05 <b>Couleurs</b></h2>
     <div class="pal">
       <div class="sw"><div class="chip" style="background:#3AB6FF"></div><div class="meta"><b>Bleu clair</b>HEX <code>#3AB6FF</code><br>RVB <code>58 · 182 · 255</code><br>CMJN <code>77 · 29 · 0 · 0</code></div></div>
       <div class="sw"><div class="chip" style="background:#031C69"></div><div class="meta"><b>Bleu marine</b>HEX <code>#031C69</code><br>RVB <code>3 · 28 · 105</code><br>CMJN <code>97 · 73 · 0 · 59</code></div></div>
@@ -111,11 +122,11 @@
   </section>
 
   <section>
-    <h2>05 <b>Contenu du pack</b></h2>
+    <h2>06 <b>Contenu du pack</b></h2>
     <div class="cols">
       <div class="box"><b>01 · Vectoriel</b>9 déclinaisons en SVG, PDF et EPS. Calques nommés : arcs, poisson, texte. Pour l'impression, l'enseigne, la broderie et le web.</div>
       <div class="box"><b>02 · PNG</b>Les 9 déclinaisons en PNG transparent, en 800, 2000 et 4000 px de large.</div>
-      <div class="box"><b>03 · 3D</b>2 rendus en relief en PNG transparent (3420 × 4380 px et 1200 px), avec aperçus sur 6 fonds.</div>
+      <div class="box"><b>03 · 3D</b>Relief de face : 2 PNG transparents (3420 × 4380 px et 1200 px) et aperçus sur 6 fonds. Perspective : 2 PNG transparents (2400 × 2800 px) et 3 maquettes murales.</div>
       <div class="box"><b>04 · Réseaux sociaux</b>Avatars carrés 1080 × 1080 px sur fond blanc et sur fond noir.</div>
     </div>
   </section>

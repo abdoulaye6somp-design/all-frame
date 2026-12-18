@@ -10,7 +10,7 @@ Le design n'a pas été modifié : mêmes formes, mêmes couleurs, mêmes positi
 | Imprimeur, enseigne, broderie, gravure, gros formats | `01-vectoriel/PDF/` ou `01-vectoriel/EPS/` |
 | Site web, éditeur (Illustrator, Figma, Inkscape, Canva) | `01-vectoriel/SVG/` |
 | Bureautique, réseaux sociaux, documents | `02-png/` (fond transparent) |
-| Logo en relief 3D | `03-3d/` (PNG transparent) |
+| Logo en relief 3D (de face ou en perspective) | `03-3d/` (PNG transparent et maquettes) |
 | Photo de profil | `04-reseaux-sociaux/` |
 | Présenter le travail au client | `05-presentation/` (planche PNG et PDF) |
 
@@ -55,6 +55,18 @@ Chaque composant reçoit :
 Les fines lignes blanches du poisson et son œil restent ouverts, comme sur l'original.
 Grâce aux reflets sur les arêtes, chaque élément reste lisible sur n'importe quel fond, même un fond noir ou de la couleur d'un élément.
 
+### Vue en perspective (`03-3d/perspective/`)
+
+Les tracés vectoriels sont extrudés en volume réel (three.js) : épaisseur, biseaux, finition laquée, logo fixé à quelques centimètres du mur avec ombre portée. Le poisson ressort davantage que les arcs et le texte. Le logo est tourné d'environ 24° pour montrer le volume.
+
+| Fichier | Description |
+|---|---|
+| `laguinedje-3d-perspective-fond-clair-transparent.png` | Version principale, PNG transparent 2400 × 2800 px (ombre incluse) |
+| `laguinedje-3d-perspective-fond-sombre-transparent.png` | Poisson et texte blancs, PNG transparent 2400 × 2800 px |
+| `maquette-mur-clair.jpg` | Mise en situation sur mur clair |
+| `maquette-mur-sombre.jpg` | Version blanche sur mur sombre |
+| `maquette-mur-sombre-poisson-noir.jpg` | Version principale sur mur sombre |
+
 ## Couleurs
 
 | Couleur | HEX | RVB | CMJN (indicatif) |
@@ -74,7 +86,8 @@ Le dossier `_build/` contient les fichiers d'origine (`source/`) et les scripts 
 2. `trace.py` vectorise chaque couche avec potrace, après lissage des contours (les angles sont conservés), et écrit `paths.json` ;
 3. `build_pack.py` génère SVG, PDF, EPS, PNG et avatars ;
 4. `render3d.py clair|sombre <sortie.png> [échelle]` calcule le rendu 3D ;
-5. `render_planche.js` produit la planche de présentation.
+5. `perspective/build_perspective.py` calcule la vue en perspective et les maquettes (après `npm install` dans `perspective/`) ;
+6. `render_planche.js` produit la planche de présentation.
 
-Dépendances : Python 3 (numpy, scipy, scikit-image, Pillow, svgelements), potrace, rsvg-convert, Node.js avec Playwright.
+Dépendances : Python 3 (numpy, scipy, scikit-image, Pillow, svgelements), potrace, rsvg-convert, Node.js avec Playwright et three.js.
 Lancez les scripts depuis le dossier `_build/`.
