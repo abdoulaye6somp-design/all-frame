@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LAGUINEDJE — Pack logo · vectoriel & 3D</title>
+<style>
+  :root { --bleu:#3AB6FF; --marine:#031C69; --ink:#0B1220; --mute:#5B6678; --line:#E3E8EF; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1600px; font-family: 'Inter', sans-serif; color: var(--ink); background: #F6F8FB; }
+  .page { padding: 64px 72px 56px; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--ink); padding-bottom: 22px; }
+  header h1 { font-family: 'Inter Display', 'Inter', sans-serif; font-weight: 800; font-size: 54px; letter-spacing: -0.02em; line-height: 1; }
+  header h1 span { color: var(--bleu); }
+  header p { color: var(--mute); font-size: 17px; text-align: right; line-height: 1.5; }
+  section { margin-top: 48px; }
+  h2 { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute); margin-bottom: 16px; display: flex; gap: 14px; align-items: baseline; }
+  h2 b { color: var(--ink); font-size: 22px; letter-spacing: -0.01em; text-transform: none; font-weight: 700; }
+  .grid { display: grid; gap: 16px; }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g6 { grid-template-columns: repeat(6, 1fr); }
+  .g2 { grid-template-columns: 1fr 1fr; }
+  .tile { border-radius: 14px; overflow: hidden; position: relative; border: 1px solid var(--line); }
+  .tile .img { display: flex; align-items: center; justify-content: center; }
+  .tile img { display: block; }
+  .tile .cap { position: absolute; left: 14px; bottom: 12px; font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,.9); color: var(--ink); }
+  .big .img { height: 520px; } .big img { height: 470px; }
+  .small .img { height: 300px; } .small img { height: 262px; }
+  .big img.d3 { height: 520px; } .small img.d3 { height: 290px; }
+  .zoom .img { height: 380px; background: #fff; } .zoom img { width: 100%; height: 380px; object-fit: cover; }
+  .dark .cap { background: rgba(11,15,25,.75); color: #fff; }
+  .note { margin-top: 12px; color: var(--mute); font-size: 15px; line-height: 1.55; max-width: 1200px; }
+  .pal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .sw { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .sw .chip { height: 120px; }
+  .sw .meta { padding: 14px 16px; font-size: 14px; line-height: 1.7; color: var(--mute); }
+  .sw .meta b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 2px; }
+  .sw code { font-family: 'DejaVu Sans Mono', monospace; color: var(--ink); font-size: 13px; }
+  .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .box { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; font-size: 14.5px; line-height: 1.65; color: var(--mute); }
+  .box b { color: var(--ink); display: block; font-size: 16px; margin-bottom: 6px; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--mute); font-size: 13px; display: flex; justify-content: space-between; }
+  .bg-white { background: #fff; } .bg-gray { background: #E9EEF3; } .bg-bleu { background: #3AB6FF; }
+  .bg-marine { background: #031C69; } .bg-noir { background: #0B0F19; }
+  .bg-grad { background: linear-gradient(180deg, #0C5070 0%, #3C968C 100%); }
+  .bg-check { background-color: #fff; background-image: linear-gradient(45deg,#EEF1F5 25%,transparent 25%,transparent 75%,#EEF1F5 75%),linear-gradient(45deg,#EEF1F5 25%,transparent 25%,transparent 75%,#EEF1F5 75%); background-size: 24px 24px; background-position: 0 0, 12px 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>LAGUINEDJE <span>·</span> Pack logo</h1>
+    <p>Vectorisation · déclinaisons · rendu 3D en relief<br>Design d'origine conservé à l'identique</p>
+  </header>
+
+  <section>
+    <h2>01 <b>Du PNG au vectoriel, puis au relief 3D</b></h2>
+    <div class="grid g3">
+      <div class="tile big bg-white"><div class="img"><img src="board/original-cadre.png"></div><span class="cap">Original fourni · PNG 1563 px</span></div>
+      <div class="tile big bg-white"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-couleur-fond-clair-ombre.svg"></div><span class="cap">Vectoriel · SVG / PDF / EPS</span></div>
+      <div class="tile big bg-check"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">3D en relief · PNG transparent 3420 px</span></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="tile zoom"><div class="img"><img src="board/zoom-original.png" style="image-rendering:pixelated"></div><span class="cap">Original agrandi ×4 · contours pixelisés</span></div>
+      <div class="tile zoom"><div class="img"><img src="board/zoom-vectoriel.png"></div><span class="cap">Vectoriel agrandi ×4 · net à toute taille</span></div>
+    </div>
+    <p class="note">Chaque élément (arc bleu clair, arc bleu marine, poisson, lettrage LAGUINEDJE) a été retracé en courbes de Bézier à partir des fichiers fournis. Les contours sont lissés, les pointes des nageoires et des arcs restent nettes, les couleurs sont reprises au pixel près. L'ombre grise d'origine sous les arcs est reproduite dans les versions « ombre ».</p>
+  </section>
+
+  <section>
+    <h2>02 <b>Rendu 3D — adapté à tous les fonds</b></h2>
+    <div class="grid g6">
+      <div class="tile small bg-white"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Blanc</span></div>
+      <div class="tile small bg-gray"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Gris clair</span></div>
+      <div class="tile small bg-bleu"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Bleu marque</span></div>
+      <div class="tile small dark bg-marine"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Marine</span></div>
+      <div class="tile small dark bg-noir"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Noir</span></div>
+      <div class="tile small dark bg-grad"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-clair-transparent.png"></div><span class="cap">Dégradé / photo</span></div>
+    </div>
+    <div class="grid g6" style="margin-top:16px">
+      <div class="tile small bg-white"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Blanc</span></div>
+      <div class="tile small bg-gray"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Gris clair</span></div>
+      <div class="tile small bg-bleu"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Bleu marque</span></div>
+      <div class="tile small dark bg-marine"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Marine</span></div>
+      <div class="tile small dark bg-noir"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Noir</span></div>
+      <div class="tile small dark bg-grad"><div class="img"><img class="d3" src="../03-3d/laguinedje-3d-fond-sombre-transparent.png"></div><span class="cap">Dégradé / photo</span></div>
+    </div>
+    <p class="note">Ligne 1 : version 3D principale (poisson noir, texte bleu). Ligne 2 : version 3D poisson et texte blancs, reprise de la déclinaison fond sombre fournie. Chaque composant reçoit un biseau arrondi, une épaisseur, des reflets brillants et une ombre portée : les contours restent lisibles même quand la couleur du fond se rapproche de celle d'un élément.</p>
+  </section>
+
+  <section>
+    <h2>03 <b>Déclinaisons vectorielles</b></h2>
+    <div class="grid g6">
+      <div class="tile small bg-white"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-couleur-fond-clair.svg"></div><span class="cap">Couleur · fond clair</span></div>
+      <div class="tile small dark bg-noir"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-couleur-fond-sombre.svg"></div><span class="cap">Couleur · fond sombre</span></div>
+      <div class="tile small bg-white"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-monochrome-noir.svg"></div><span class="cap">Monochrome noir</span></div>
+      <div class="tile small dark bg-marine"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-monochrome-blanc.svg"></div><span class="cap">Monochrome blanc</span></div>
+      <div class="tile small bg-gray"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-monochrome-marine.svg"></div><span class="cap">Monochrome marine</span></div>
+      <div class="tile small bg-white"><div class="img"><img src="../01-vectoriel/SVG/laguinedje-symbole-fond-clair.svg"></div><span class="cap">Symbole seul</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 <b>Couleurs</b></h2>
+    <div class="pal">
+      <div class="sw"><div class="chip" style="background:#3AB6FF"></div><div class="meta"><b>Bleu clair</b>HEX <code>#3AB6FF</code><br>RVB <code>58 · 182 · 255</code><br>CMJN <code>77 · 29 · 0 · 0</code></div></div>
+      <div class="sw"><div class="chip" style="background:#031C69"></div><div class="meta"><b>Bleu marine</b>HEX <code>#031C69</code><br>RVB <code>3 · 28 · 105</code><br>CMJN <code>97 · 73 · 0 · 59</code></div></div>
+      <div class="sw"><div class="chip" style="background:#000"></div><div class="meta"><b>Noir</b>HEX <code>#000000</code><br>RVB <code>0 · 0 · 0</code><br>CMJN <code>0 · 0 · 0 · 100</code></div></div>
+      <div class="sw"><div class="chip" style="background:#fff; border-bottom:1px solid #E3E8EF"></div><div class="meta"><b>Blanc</b>HEX <code>#FFFFFF</code><br>RVB <code>255 · 255 · 255</code><br>CMJN <code>0 · 0 · 0 · 0</code></div></div>
+    </div>
+    <p class="note">Valeurs CMJN calculées depuis le RVB, à titre indicatif : à faire valider par l'imprimeur (épreuve couleur) avant toute impression.</p>
+  </section>
+
+  <section>
+    <h2>05 <b>Contenu du pack</b></h2>
+    <div class="cols">
+      <div class="box"><b>01 · Vectoriel</b>9 déclinaisons en SVG, PDF et EPS. Calques nommés : arcs, poisson, texte. Pour l'impression, l'enseigne, la broderie et le web.</div>
+      <div class="box"><b>02 · PNG</b>Les 9 déclinaisons en PNG transparent, en 800, 2000 et 4000 px de large.</div>
+      <div class="box"><b>03 · 3D</b>2 rendus en relief en PNG transparent (3420 × 4380 px et 1200 px), avec aperçus sur 6 fonds.</div>
+      <div class="box"><b>04 · Réseaux sociaux</b>Avatars carrés 1080 × 1080 px sur fond blanc et sur fond noir.</div>
+    </div>
+  </section>
+
+  <footer><span>LAGUINEDJE · pack logo</span><span>Décembre 2026</span></footer>
+</div>
+</body>
+</html>
